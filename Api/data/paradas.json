@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "ruta_id": 1,
+    "cliente": "Cliente A",
+    "direccion": "Av. Principal 123",
+    "coordenadas": "19.4326,-99.1332",
+    "orden_entrega": 1,
+    "estado": "en_espera"
+  },
+  {
+    "id": 2,
+    "ruta_id": 1,
+    "cliente": "Cliente B",
+    "direccion": "Calle Secundaria 456",
+    "coordenadas": "19.4350,-99.1350",
+    "orden_entrega": 2,
+    "estado": "en_espera"
+  },
+  {
+    "id": 3,
+    "ruta_id": 1,
+    "cliente": "Cliente C",
+    "direccion": "Boulevard Norte 789",
+    "coordenadas": "19.4375,-99.1375",
+    "orden_entrega": 3,
+    "estado": "en_espera"
+  },
+  {
+    "id": 4,
+    "ruta_id": 2,
+    "cliente": "Cliente D",
+    "direccion": "Av. Sur 321",
+    "coordenadas": "19.4300,-99.1300",
+    "orden_entrega": 1,
+    "estado": "en_espera"
+  },
+  {
+    "id": 5,
+    "ruta_id": 2,
+    "cliente": "Cliente E",
+    "direccion": "Calle Este 654",
+    "coordenadas": "19.4280,-99.1280",
+    "orden_entrega": 2,
+    "estado": "en_espera"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "entrega_id": "EV-9901",
+    "pedido_id": "ORD-5520",
+    "planeacion_id": "PLAN-2024-001",
+    "estatus_final": "entregado_parcial",
+    "fecha_hora_entrega": "2024-05-20T09:45:12",
+    "detalles_recibidos": [
+      { "sku": "ACE-001", "cantidad_recibida": 10, "novedad": "ok" },
+      { "sku": "DET-002", "cantidad_recibida": 4, "novedad": "1 garrafon roto - rechazado" }
+    ],
+    "evidencias": {
+      "foto_fachada_url": "https://storage.com/foto1.jpg",
+      "foto_mercancia_url": "https://storage.com/foto2.jpg",
+      "firma_base64": "data:image/png;base64,iVBORw0KGgoAAA...",
+      "geolocalizacion_real": { "lat": 25.6715, "lng": -100.3096 }
+    },
+    "incidente_reportado": "El cliente rechazo un garrafon por daño en empaque",
+    "pago_transportista_autorizado": false
+  }
+]

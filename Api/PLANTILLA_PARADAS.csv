@@ -1,0 +1,8 @@
+ruta_id,cliente,direccion,coordenadas,orden_entrega,estado
+1,Supermercado Central,"Av. Reforma 500, Col. Centro","19.4326,-99.1332",1,en_espera
+1,Farmacia del Ahorro,"Calle Insurgentes 1234, Col. Roma","19.4200,-99.1600",2,en_espera
+1,Tienda de Conveniencia,"Blvd. Miguel Angel 789, Col. Polanco","19.4300,-99.1900",3,en_espera
+1,Restaurante El Buen Sabor,"Av. Paseo de la Reforma 2000, Col. Juarez","19.4400,-99.1500",4,en_espera
+2,Hospital General,"Calzada de Tlalpan 4800, Col. Toriello Guerra","19.3000,-99.1400",1,en_espera
+2,Escuela Primaria,"Calle Xola 123, Col. Del Valle","19.3800,-99.1700",2,en_espera
+2,Oficina Corporativa,"Av. Ejercito Nacional 843, Col. Granada","19.4500,-99.2000",3,en_espera

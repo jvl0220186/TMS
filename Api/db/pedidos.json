@@ -1,0 +1,67 @@
+[
+  {
+    "pedido_id": "ORD-5520",
+    "cliente": "Farmacias del Ahorro",
+    "direccion_texto": "Av. Juarez 150, Centro, Monterrey, CP 64000",
+    "coordenadas": {
+      "lat": 25.6714,
+      "lng": -100.3095
+    },
+    "estado_geocodificacion": "exitoso",
+    "detalles": [
+      {
+        "sku": "ACE-001",
+        "descripcion": "Aceite Vegetal 1L",
+        "cantidad_pedida": 10,
+        "unidad": "Cajas"
+      },
+      {
+        "sku": "DET-002",
+        "descripcion": "Detergente Multiusos",
+        "cantidad_pedida": 5,
+        "unidad": "Garrafon"
+      }
+    ],
+    "peso_total_kg": 45.0,
+    "volumen_total_m3": 0.8
+  },
+  {
+    "pedido_id": "ORD-001",
+    "cliente": "FARMACIAS DEL AHORRO",
+    "direccion_texto": "AV JUAREZ 150, CENTRO, MONMTERREY, CP 64000",
+    "coordenadas": {
+      "lat": 0.0,
+      "lng": 0.0
+    },
+    "estado_geocodificacion": "pendiente",
+    "detalles": [],
+    "peso_total_kg": 0.0,
+    "volumen_total_m3": 0.0
+  },
+  {
+    "pedido_id": "ORD-001",
+    "cliente": "SUMERMERCADO CENTRAL",
+    "direccion_texto": "AV REFORMA 500, COL. CENTRO, CDMX, CP 06000",
+    "coordenadas": {
+      "lat": 0.0,
+      "lng": 0.0
+    },
+    "estado_geocodificacion": "pendiente",
+    "detalles": [],
+    "peso_total_kg": 0.0,
+    "volumen_total_m3": 0.0
+  },
+  {
+    "pedido_id": "ORD-003",
+    "cliente": "TIENDA CONVENIENCIA",
+    "direccion_texto": "CALLE PRINCIPAL 13, GUADALAJARA, JALISCO",
+    "coordenadas": {
+      "lat": 0.0,
+      "lng": 0.0
+    },
+    "estado_geocodificacion": "pendiente",
+    "detalles": [],
+    "peso_total_kg": 0.0,
+    "volumen_total_m3": 0.0
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "chofer_id": 2,
+    "vehiculo": "Camión-001",
+    "lista_de_paradas": [1, 2, 3],
+    "estado": "en_proceso"
+  },
+  {
+    "id": 2,
+    "chofer_id": 3,
+    "vehiculo": "Camión-002",
+    "lista_de_paradas": [4, 5],
+    "estado": "pendiente"
+  }
+]

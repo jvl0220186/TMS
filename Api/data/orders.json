@@ -1,0 +1,79 @@
+[
+  {
+    "id": "WMS-101",
+    "customer_id": 1,
+    "date_created": "2026-01-25T20:12:15.065683",
+    "total_weight": 450.0,
+    "total_volume": 2.5,
+    "full_address": "Av. Juarez 150, Centro, Monterrey, CP 64000",
+    "lat": 25.6714,
+    "lng": -100.3095,
+    "status": "Cargado"
+  },
+  {
+    "id": "WMS-102",
+    "customer_id": 2,
+    "date_created": "2026-01-25T20:12:15.066679",
+    "total_weight": 320.0,
+    "total_volume": 1.8,
+    "full_address": "Av. Reforma 500, Col. Centro, CDMX, CP 06000",
+    "lat": 19.4326,
+    "lng": -99.1332,
+    "status": "Entregado"
+  },
+  {
+    "id": "WMS-103",
+    "customer_id": 3,
+    "date_created": "2026-01-25T20:12:15.066679",
+    "total_weight": 280.0,
+    "total_volume": 1.5,
+    "full_address": "Calle Principal 123, Guadalajara, Jalisco",
+    "lat": 20.6597,
+    "lng": -103.3496,
+    "status": "Cargado"
+  },
+  {
+    "id": "WMS-104",
+    "customer_id": 1,
+    "date_created": "2026-01-25T20:12:15.066679",
+    "total_weight": 380.0,
+    "total_volume": 2.0,
+    "full_address": "Av. Constitución 200, Monterrey",
+    "lat": 25.68,
+    "lng": -100.31,
+    "status": "Cargado"
+  },
+  {
+    "id": "WMS-105",
+    "customer_id": 2,
+    "date_created": "2026-01-25T20:12:15.066679",
+    "total_weight": 250.0,
+    "total_volume": 1.2,
+    "full_address": "Calle Insurgentes 300, CDMX",
+    "lat": 19.43,
+    "lng": -99.14,
+    "status": "Cargado"
+  },
+  {
+    "id": "ORD-001",
+    "customer_id": 4,
+    "date_created": "2026-01-25T22:11:24.573268",
+    "total_weight": 0.0,
+    "total_volume": 0.0,
+    "full_address": "AV REFORMA 500, COL. CENTRO, CDMX, CP 06000",
+    "lat": 19.4326,
+    "lng": -99.1332,
+    "status": "Entregado"
+  },
+  {
+    "id": "ORD-003",
+    "customer_id": 5,
+    "date_created": "2026-01-25T22:11:24.579828",
+    "total_weight": 0.0,
+    "total_volume": 0.0,
+    "full_address": "CALLE PRINCIPAL 13, GUADALAJARA, JALISCO",
+    "lat": 20.6597,
+    "lng": -103.3496,
+    "status": "Entregado"
+  }
+]

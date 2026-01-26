@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "user_id": 1,
+    "token": "Re3rQF9QCLQxcdmIosBSenNRmmbBiNIF4ByMQD8fxJ0",
+    "last_login": "2026-01-25T20:53:59.760113"
+  },
+  {
+    "id": 2,
+    "user_id": 1,
+    "token": "ahZ3XKZVCCOkqaR2OAFC_njTDBPMnh25b1DLpV-dtFI",
+    "last_login": "2026-01-25T21:11:24.204046"
+  },
+  {
+    "id": 3,
+    "user_id": 1,
+    "token": "ZvZrzuMSMM_Q608h9X2uoDyD2REf3EshM_JXmTlomQU",
+    "last_login": "2026-01-25T21:50:13.998576"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "load_order_id": "LC-20260125-1",
+    "order_id": "WMS-102",
+    "sequence_number": 1,
+    "arrival_time": "2026-01-25T22:10:40.860570",
+    "departure_time": null
+  },
+  {
+    "id": 2,
+    "load_order_id": "LC-20260125-1",
+    "order_id": "WMS-101",
+    "sequence_number": 2,
+    "arrival_time": null,
+    "departure_time": null
+  },
+  {
+    "id": 3,
+    "load_order_id": "LC-20260125-1",
+    "order_id": "WMS-102",
+    "sequence_number": 1,
+    "arrival_time": null,
+    "departure_time": null
+  },
+  {
+    "id": 4,
+    "load_order_id": "LC-20260125-1",
+    "order_id": "WMS-101",
+    "sequence_number": 2,
+    "arrival_time": null,
+    "departure_time": null
+  },
+  {
+    "id": 5,
+    "load_order_id": "LC-20260125-1",
+    "order_id": "WMS-102",
+    "sequence_number": 1,
+    "arrival_time": null,
+    "departure_time": null
+  },
+  {
+    "id": 6,
+    "load_order_id": "LC-20260125-1",
+    "order_id": "WMS-101",
+    "sequence_number": 2,
+    "arrival_time": null,
+    "departure_time": null
+  },
+  {
+    "id": 7,
+    "load_order_id": "LC-20260125-1",
+    "order_id": "WMS-102",
+    "sequence_number": 1,
+    "arrival_time": null,
+    "departure_time": null
+  },
+  {
+    "id": 8,
+    "load_order_id": "LC-20260125-1",
+    "order_id": "WMS-101",
+    "sequence_number": 2,
+    "arrival_time": null,
+    "departure_time": null
+  },
+  {
+    "id": 9,
+    "load_order_id": "LC-20260125-1",
+    "order_id": "WMS-103",
+    "sequence_number": 1,
+    "arrival_time": null,
+    "departure_time": null
+  },
+  {
+    "id": 10,
+    "load_order_id": "LC-20260125-1",
+    "order_id": "WMS-104",
+    "sequence_number": 2,
+    "arrival_time": null,
+    "departure_time": null
+  },
+  {
+    "id": 11,
+    "load_order_id": "LC-20260125-1",
+    "order_id": "ORD-001",
+    "sequence_number": 1,
+    "arrival_time": null,
+    "departure_time": "2026-01-25T22:12:02.112098"
+  },
+  {
+    "id": 12,
+    "load_order_id": "LC-20260125-1",
+    "order_id": "ORD-003",
+    "sequence_number": 2,
+    "arrival_time": null,
+    "departure_time": "2026-01-25T22:12:38.865787"
+  },
+  {
+    "id": 13,
+    "load_order_id": "LC-20260125-2",
+    "order_id": "ORD-001",
+    "sequence_number": 1,
+    "arrival_time": "2026-01-25T22:11:50.195485",
+    "departure_time": null
+  },
+  {
+    "id": 14,
+    "load_order_id": "LC-20260125-2",
+    "order_id": "ORD-003",
+    "sequence_number": 2,
+    "arrival_time": "2026-01-25T22:12:14.110862",
+    "departure_time": null
+  }
+]

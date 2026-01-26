@@ -1,0 +1,226 @@
+[
+  {
+    "id": 1,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T21:30:03.060670",
+    "gps_lat": 25.739439232311053,
+    "gps_lng": -100.19002143158148
+  },
+  {
+    "id": 2,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T21:30:26.092930",
+    "gps_lat": 25.739788432055004,
+    "gps_lng": -100.19012156277024
+  },
+  {
+    "id": 3,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T21:30:52.139402",
+    "gps_lat": 25.73949933954521,
+    "gps_lng": -100.19003108965039
+  },
+  {
+    "id": 4,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T21:30:52.146435",
+    "gps_lat": 25.73949933954521,
+    "gps_lng": -100.19003108965039
+  },
+  {
+    "id": 5,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T21:37:21.797244",
+    "gps_lat": 25.73950288144449,
+    "gps_lng": -100.1900273847784
+  },
+  {
+    "id": 6,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T21:38:00.320701",
+    "gps_lat": 25.738888,
+    "gps_lng": -100.1898845
+  },
+  {
+    "id": 7,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T21:38:00.327180",
+    "gps_lat": 25.738888,
+    "gps_lng": -100.1898845
+  },
+  {
+    "id": 8,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T21:38:00.337995",
+    "gps_lat": 25.738888,
+    "gps_lng": -100.1898845
+  },
+  {
+    "id": 9,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T21:38:00.344081",
+    "gps_lat": 25.738888,
+    "gps_lng": -100.1898845
+  },
+  {
+    "id": 10,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T21:38:00.352379",
+    "gps_lat": 25.738888,
+    "gps_lng": -100.1898845
+  },
+  {
+    "id": 11,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T21:38:00.357226",
+    "gps_lat": 25.738888,
+    "gps_lng": -100.1898845
+  },
+  {
+    "id": 12,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T21:46:24.867880",
+    "gps_lat": 25.738888,
+    "gps_lng": -100.1898845
+  },
+  {
+    "id": 13,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T22:03:41.395841",
+    "gps_lat": 25.73946887287517,
+    "gps_lng": -100.19003334899047
+  },
+  {
+    "id": 14,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T22:10:40.820559",
+    "gps_lat": 25.739443886985313,
+    "gps_lng": -100.19002722812439
+  },
+  {
+    "id": 15,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T22:10:40.830309",
+    "gps_lat": 25.739443886985313,
+    "gps_lng": -100.19002722812439
+  },
+  {
+    "id": 16,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T22:10:40.838972",
+    "gps_lat": 25.739443886985313,
+    "gps_lng": -100.19002722812439
+  },
+  {
+    "id": 17,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T22:10:40.849043",
+    "gps_lat": 25.739443886985313,
+    "gps_lng": -100.19002722812439
+  },
+  {
+    "id": 18,
+    "route_stop_id": 1,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T22:10:40.860570",
+    "gps_lat": 25.739443886985313,
+    "gps_lng": -100.19002722812439
+  },
+  {
+    "id": 19,
+    "route_stop_id": 13,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T22:11:50.195485",
+    "gps_lat": 25.73939975760811,
+    "gps_lng": -100.19001823243362
+  },
+  {
+    "id": 20,
+    "route_stop_id": 11,
+    "event_type": "Confirmación_Entrega",
+    "timestamp": "2026-01-25T22:12:02.112098",
+    "gps_lat": null,
+    "gps_lng": null
+  },
+  {
+    "id": 21,
+    "route_stop_id": 14,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T22:12:14.065236",
+    "gps_lat": 25.7377,
+    "gps_lng": -100.2808
+  },
+  {
+    "id": 22,
+    "route_stop_id": 14,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T22:12:14.076859",
+    "gps_lat": 25.7377,
+    "gps_lng": -100.2808
+  },
+  {
+    "id": 23,
+    "route_stop_id": 14,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T22:12:14.084481",
+    "gps_lat": 25.7377,
+    "gps_lng": -100.2808
+  },
+  {
+    "id": 24,
+    "route_stop_id": 14,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T22:12:14.094391",
+    "gps_lat": 25.7377,
+    "gps_lng": -100.2808
+  },
+  {
+    "id": 25,
+    "route_stop_id": 14,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T22:12:14.101389",
+    "gps_lat": 25.7377,
+    "gps_lng": -100.2808
+  },
+  {
+    "id": 26,
+    "route_stop_id": 14,
+    "event_type": "Llegada",
+    "timestamp": "2026-01-25T22:12:14.110862",
+    "gps_lat": 25.7377,
+    "gps_lng": -100.2808
+  },
+  {
+    "id": 27,
+    "route_stop_id": 12,
+    "event_type": "Confirmación_Entrega",
+    "timestamp": "2026-01-25T22:12:26.046363",
+    "gps_lat": null,
+    "gps_lng": null
+  },
+  {
+    "id": 28,
+    "route_stop_id": 12,
+    "event_type": "Confirmación_Entrega",
+    "timestamp": "2026-01-25T22:12:38.865787",
+    "gps_lat": null,
+    "gps_lng": null
+  }
+]

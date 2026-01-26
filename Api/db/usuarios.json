@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "usuario": "admin_logistica",
+    "password": "admin123",
+    "nombre": "Carlos Perez",
+    "rol": "admin",
+    "permisos": ["cargar_layout", "ver_historico", "gestionar_usuarios"]
+  },
+  {
+    "id": 2,
+    "usuario": "chofer_01",
+    "password": "chofer123",
+    "nombre": "Juan Rodriguez",
+    "rol": "chofer",
+    "permisos": ["ver_ruta", "registrar_entrega"]
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "planeaciones": [
+    {
+      "fecha": "2026-01-26",
+      "ruta_id": 1,
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-01-26",
+      "ruta_id": 2,
+      "estado": "pendiente"
+    }
+  ],
+  "rutas": [
+    {
+      "chofer_id": 2,
+      "vehiculo": "Camion-003",
+      "lista_de_paradas": [1, 2, 3, 4]
+    },
+    {
+      "chofer_id": 3,
+      "vehiculo": "Camion-004",
+      "lista_de_paradas": [5, 6, 7]
+    }
+  ],
+  "paradas": [
+    {
+      "ruta_id": 1,
+      "cliente": "Supermercado Central",
+      "direccion": "Av. Reforma 500, Col. Centro",
+      "coordenadas": "19.4326,-99.1332",
+      "orden_entrega": 1,
+      "estado": "en_espera"
+    },
+    {
+      "ruta_id": 1,
+      "cliente": "Farmacia del Ahorro",
+      "direccion": "Calle Insurgentes 1234, Col. Roma",
+      "coordenadas": "19.4200,-99.1600",
+      "orden_entrega": 2,
+      "estado": "en_espera"
+    },
+    {
+      "ruta_id": 1,
+      "cliente": "Tienda de Conveniencia",
+      "direccion": "Blvd. Miguel Angel 789, Col. Polanco",
+      "coordenadas": "19.4300,-99.1900",
+      "orden_entrega": 3,
+      "estado": "en_espera"
+    },
+    {
+      "ruta_id": 1,
+      "cliente": "Restaurante El Buen Sabor",
+      "direccion": "Av. Paseo de la Reforma 2000, Col. Juarez",
+      "coordenadas": "19.4400,-99.1500",
+      "orden_entrega": 4,
+      "estado": "en_espera"
+    },
+    {
+      "ruta_id": 2,
+      "cliente": "Hospital General",
+      "direccion": "Calzada de Tlalpan 4800, Col. Toriello Guerra",
+      "coordenadas": "19.3000,-99.1400",
+      "orden_entrega": 1,
+      "estado": "en_espera"
+    },
+    {
+      "ruta_id": 2,
+      "cliente": "Escuela Primaria",
+      "direccion": "Calle Xola 123, Col. Del Valle",
+      "coordenadas": "19.3800,-99.1700",
+      "orden_entrega": 2,
+      "estado": "en_espera"
+    },
+    {
+      "ruta_id": 2,
+      "cliente": "Oficina Corporativa",
+      "direccion": "Av. Ejercito Nacional 843, Col. Granada",
+      "coordenadas": "19.4500,-99.2000",
+      "orden_entrega": 3,
+      "estado": "en_espera"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "planeacion_id": "PLAN-2024-001",
+    "fecha_creacion": "2024-05-20T08:00:00",
+    "chofer_id": 2,
+    "vehiculo_placas": "XYZ-1234",
+    "estado_viaje": "en_ruta",
+    "ruta_optimizada": [
+      {
+        "orden_visita": 1,
+        "pedido_id": "ORD-5520",
+        "estado_parada": "pendiente",
+        "hora_estimada_llegada": "09:30:00",
+        "validacion_carga_almacen": true
+      }
+    ]
+  }
+]

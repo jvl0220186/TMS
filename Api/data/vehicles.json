@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "plates": "ABC-123",
+    "model": "Camioneta 3.5 Ton",
+    "max_volume_m3": 15.0,
+    "max_weight_kg": 3500.0
+  },
+  {
+    "id": 2,
+    "plates": "XYZ-456",
+    "model": "Camioneta 2.5 Ton",
+    "max_volume_m3": 12.0,
+    "max_weight_kg": 2500.0
+  },
+  {
+    "id": 3,
+    "plates": "DEF-789",
+    "model": "Camioneta 3.5 Ton",
+    "max_volume_m3": 15.0,
+    "max_weight_kg": 3500.0
+  },
+  {
+    "id": 4,
+    "plates": "GHI-012",
+    "model": "Camioneta 2.5 Ton",
+    "max_volume_m3": 12.0,
+    "max_weight_kg": 2500.0
+  },
+  {
+    "id": 5,
+    "plates": "JKL-345",
+    "model": "Camioneta 3.5 Ton",
+    "max_volume_m3": 15.0,
+    "max_weight_kg": 3500.0
+  }
+]

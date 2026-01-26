@@ -1,0 +1,8 @@
+{
+  "punto_partida_almacen": { "lat": 25.7265, "lng": -100.3120, "nombre": "CEDIS Principal" },
+  "costo_km_promedio": 12.50,
+  "capacidad_maxima_m3": 15.0,
+  "api_keys": {
+    "google_maps": "AIzaSy..."
+  }
+}

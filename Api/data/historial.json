@@ -1,0 +1,9 @@
+[
+  {
+    "usuario_id": 1,
+    "evento": "login",
+    "timestamp": "2026-01-25T17:36:53.287929",
+    "detalles": "Usuario admin inició sesión",
+    "id": 1
+  }
+]

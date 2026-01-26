@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Farmacias del Ahorro",
+    "tax_id": "FAH123456789",
+    "default_address": "Av. Juarez 150, Centro, Monterrey, CP 64000",
+    "default_lat": 25.6714,
+    "default_lng": -100.3095
+  },
+  {
+    "id": 2,
+    "name": "Supermercado Central",
+    "tax_id": "SCM987654321",
+    "default_address": "Av. Reforma 500, Col. Centro, CDMX, CP 06000",
+    "default_lat": 19.4326,
+    "default_lng": -99.1332
+  },
+  {
+    "id": 3,
+    "name": "Tienda de Conveniencia",
+    "tax_id": "TCV456789123",
+    "default_address": "Calle Principal 123, Guadalajara, Jalisco",
+    "default_lat": 20.6597,
+    "default_lng": -103.3496
+  },
+  {
+    "id": 4,
+    "name": "SUMERMERCADO CENTRAL",
+    "tax_id": null,
+    "default_address": "AV REFORMA 500, COL. CENTRO, CDMX, CP 06000",
+    "default_lat": null,
+    "default_lng": null
+  },
+  {
+    "id": 5,
+    "name": "TIENDA CONVENIENCIA",
+    "tax_id": null,
+    "default_address": "CALLE PRINCIPAL 13, GUADALAJARA, JALISCO",
+    "default_lat": null,
+    "default_lng": null
+  }
+]

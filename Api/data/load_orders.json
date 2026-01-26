@@ -1,0 +1,28 @@
+[
+  {
+    "id": "LC-20260125-1",
+    "user_id": 1,
+    "vehicle_id": 2,
+    "driver_id": 2,
+    "date_planned": "2026-01-25T21:50:31.128654",
+    "status": "En_Ruta",
+    "return_to_base": false,
+    "order_ids": [
+      "ORD-001",
+      "ORD-003"
+    ]
+  },
+  {
+    "id": "LC-20260125-2",
+    "user_id": 1,
+    "vehicle_id": 3,
+    "driver_id": 3,
+    "date_planned": "2026-01-25T22:11:31.885046",
+    "status": "En_Ruta",
+    "return_to_base": false,
+    "order_ids": [
+      "ORD-001",
+      "ORD-003"
+    ]
+  }
+]

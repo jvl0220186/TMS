@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "order_id": "WMS-101",
+    "sku": "SKU-01",
+    "description": "Caja Aceite Vegetal 1L",
+    "quantity": 10,
+    "unit": "Cajas"
+  },
+  {
+    "id": 2,
+    "order_id": "WMS-101",
+    "sku": "SKU-02",
+    "description": "Pack Jabón Líquido",
+    "quantity": 5,
+    "unit": "Packs"
+  },
+  {
+    "id": 3,
+    "order_id": "WMS-102",
+    "sku": "SKU-03",
+    "description": "Detergente Multiusos",
+    "quantity": 8,
+    "unit": "Garrafones"
+  },
+  {
+    "id": 4,
+    "order_id": "WMS-103",
+    "sku": "SKU-04",
+    "description": "Aceite de Cocina",
+    "quantity": 12,
+    "unit": "Botellas"
+  },
+  {
+    "id": 5,
+    "order_id": "WMS-104",
+    "sku": "GEN-001",
+    "description": "Mercancía General",
+    "quantity": 1,
+    "unit": "Pedido"
+  },
+  {
+    "id": 6,
+    "order_id": "WMS-105",
+    "sku": "GEN-001",
+    "description": "Mercancía General",
+    "quantity": 1,
+    "unit": "Pedido"
+  },
+  {
+    "id": 7,
+    "order_id": "ORD-001",
+    "sku": "GEN-001",
+    "description": "Mercancía General",
+    "quantity": 1,
+    "unit": "Pedido"
+  },
+  {
+    "id": 8,
+    "order_id": "ORD-003",
+    "sku": "GEN-001",
+    "description": "Mercancía General",
+    "quantity": 1,
+    "unit": "Pedido"
+  },
+  {
+    "id": 9,
+    "order_id": "ORD-001",
+    "sku": "GEN-001",
+    "description": "Mercancía General",
+    "quantity": 1,
+    "unit": "Pedido"
+  },
+  {
+    "id": 10,
+    "order_id": "ORD-001",
+    "sku": "GEN-001",
+    "description": "Mercancía General",
+    "quantity": 1,
+    "unit": "Pedido"
+  },
+  {
+    "id": 11,
+    "order_id": "ORD-003",
+    "sku": "GEN-001",
+    "description": "Mercancía General",
+    "quantity": 1,
+    "unit": "Pedido"
+  }
+]
