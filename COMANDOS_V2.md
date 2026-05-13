@@ -2,25 +2,25 @@
 
 ## Paso 1: Generar Datos de Ejemplo
 ```bash
-cd C:\DNSolutions\TMS\Api
+cd C:\TMS\Api
 python generate_sample_data.py
 ```
 
 ## Paso 2: Iniciar API v2
 ```bash
-cd C:\DNSolutions\TMS\Api
+cd C:\TMS\Api
 python -m uvicorn main_v2:app --reload --port 8001
 ```
 
 O alternativamente:
 ```bash
-cd C:\DNSolutions\TMS\Api
+cd C:\TMS\Api
 python main_v2.py
 ```
 
 ## Paso 3: Iniciar Frontend
 ```bash
-cd C:\DNSolutions\TMS\WebSite
+cd C:\TMS\WebSite
 npm start
 ```
 
